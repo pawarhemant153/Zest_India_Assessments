@@ -1,0 +1,97 @@
+D:\Zest India .NET Assessment project\DotNetCoreTasks\WebApiDay13Task\WebApiDay13Task\bin\Debug\net8.0\appsettings.Development.json
+D:\Zest India .NET Assessment project\DotNetCoreTasks\WebApiDay13Task\WebApiDay13Task\bin\Debug\net8.0\appsettings.json
+D:\Zest India .NET Assessment project\DotNetCoreTasks\WebApiDay13Task\WebApiDay13Task\bin\Debug\net8.0\WebApiDay13Task.exe
+D:\Zest India .NET Assessment project\DotNetCoreTasks\WebApiDay13Task\WebApiDay13Task\bin\Debug\net8.0\WebApiDay13Task.deps.json
+D:\Zest India .NET Assessment project\DotNetCoreTasks\WebApiDay13Task\WebApiDay13Task\bin\Debug\net8.0\WebApiDay13Task.runtimeconfig.json
+D:\Zest India .NET Assessment project\DotNetCoreTasks\WebApiDay13Task\WebApiDay13Task\bin\Debug\net8.0\WebApiDay13Task.dll
+D:\Zest India .NET Assessment project\DotNetCoreTasks\WebApiDay13Task\WebApiDay13Task\bin\Debug\net8.0\WebApiDay13Task.pdb
+D:\Zest India .NET Assessment project\DotNetCoreTasks\WebApiDay13Task\WebApiDay13Task\bin\Debug\net8.0\Microsoft.OpenApi.dll
+D:\Zest India .NET Assessment project\DotNetCoreTasks\WebApiDay13Task\WebApiDay13Task\bin\Debug\net8.0\Swashbuckle.AspNetCore.Swagger.dll
+D:\Zest India .NET Assessment project\DotNetCoreTasks\WebApiDay13Task\WebApiDay13Task\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerGen.dll
+D:\Zest India .NET Assessment project\DotNetCoreTasks\WebApiDay13Task\WebApiDay13Task\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerUI.dll
+D:\Zest India .NET Assessment project\DotNetCoreTasks\WebApiDay13Task\WebApiDay13Task\obj\Debug\net8.0\WebApiDay13Task.csproj.AssemblyReference.cache
+D:\Zest India .NET Assessment project\DotNetCoreTasks\WebApiDay13Task\WebApiDay13Task\obj\Debug\net8.0\WebApiDay13Task.GeneratedMSBuildEditorConfig.editorconfig
+D:\Zest India .NET Assessment project\DotNetCoreTasks\WebApiDay13Task\WebApiDay13Task\obj\Debug\net8.0\WebApiDay13Task.AssemblyInfoInputs.cache
+D:\Zest India .NET Assessment project\DotNetCoreTasks\WebApiDay13Task\WebApiDay13Task\obj\Debug\net8.0\WebApiDay13Task.AssemblyInfo.cs
+D:\Zest India .NET Assessment project\DotNetCoreTasks\WebApiDay13Task\WebApiDay13Task\obj\Debug\net8.0\WebApiDay13Task.csproj.CoreCompileInputs.cache
+D:\Zest India .NET Assessment project\DotNetCoreTasks\WebApiDay13Task\WebApiDay13Task\obj\Debug\net8.0\WebApiDay13Task.MvcApplicationPartsAssemblyInfo.cs
+D:\Zest India .NET Assessment project\DotNetCoreTasks\WebApiDay13Task\WebApiDay13Task\obj\Debug\net8.0\WebApiDay13Task.MvcApplicationPartsAssemblyInfo.cache
+D:\Zest India .NET Assessment project\DotNetCoreTasks\WebApiDay13Task\WebApiDay13Task\obj\Debug\net8.0\staticwebassets.build.json
+D:\Zest India .NET Assessment project\DotNetCoreTasks\WebApiDay13Task\WebApiDay13Task\obj\Debug\net8.0\staticwebassets.development.json
+D:\Zest India .NET Assessment project\DotNetCoreTasks\WebApiDay13Task\WebApiDay13Task\obj\Debug\net8.0\staticwebassets\msbuild.WebApiDay13Task.Microsoft.AspNetCore.StaticWebAssets.props
+D:\Zest India .NET Assessment project\DotNetCoreTasks\WebApiDay13Task\WebApiDay13Task\obj\Debug\net8.0\staticwebassets\msbuild.build.WebApiDay13Task.props
+D:\Zest India .NET Assessment project\DotNetCoreTasks\WebApiDay13Task\WebApiDay13Task\obj\Debug\net8.0\staticwebassets\msbuild.buildMultiTargeting.WebApiDay13Task.props
+D:\Zest India .NET Assessment project\DotNetCoreTasks\WebApiDay13Task\WebApiDay13Task\obj\Debug\net8.0\staticwebassets\msbuild.buildTransitive.WebApiDay13Task.props
+D:\Zest India .NET Assessment project\DotNetCoreTasks\WebApiDay13Task\WebApiDay13Task\obj\Debug\net8.0\staticwebassets.pack.json
+D:\Zest India .NET Assessment project\DotNetCoreTasks\WebApiDay13Task\WebApiDay13Task\obj\Debug\net8.0\scopedcss\bundle\WebApiDay13Task.styles.css
+D:\Zest India .NET Assessment project\DotNetCoreTasks\WebApiDay13Task\WebApiDay13Task\obj\Debug\net8.0\WebApiDa.0349B839.Up2Date
+D:\Zest India .NET Assessment project\DotNetCoreTasks\WebApiDay13Task\WebApiDay13Task\obj\Debug\net8.0\WebApiDay13Task.dll
+D:\Zest India .NET Assessment project\DotNetCoreTasks\WebApiDay13Task\WebApiDay13Task\obj\Debug\net8.0\refint\WebApiDay13Task.dll
+D:\Zest India .NET Assessment project\DotNetCoreTasks\WebApiDay13Task\WebApiDay13Task\obj\Debug\net8.0\WebApiDay13Task.pdb
+D:\Zest India .NET Assessment project\DotNetCoreTasks\WebApiDay13Task\WebApiDay13Task\obj\Debug\net8.0\WebApiDay13Task.genruntimeconfig.cache
+D:\Zest India .NET Assessment project\DotNetCoreTasks\WebApiDay13Task\WebApiDay13Task\obj\Debug\net8.0\ref\WebApiDay13Task.dll
+D:\Zest_India-Training\DotNetCoreTasks\WebApiDay13Task\WebApiDay13Task\bin\Debug\net8.0\appsettings.Development.json
+D:\Zest_India-Training\DotNetCoreTasks\WebApiDay13Task\WebApiDay13Task\bin\Debug\net8.0\appsettings.json
+D:\Zest_India-Training\DotNetCoreTasks\WebApiDay13Task\WebApiDay13Task\bin\Debug\net8.0\WebApiDay13Task.exe
+D:\Zest_India-Training\DotNetCoreTasks\WebApiDay13Task\WebApiDay13Task\bin\Debug\net8.0\WebApiDay13Task.deps.json
+D:\Zest_India-Training\DotNetCoreTasks\WebApiDay13Task\WebApiDay13Task\bin\Debug\net8.0\WebApiDay13Task.runtimeconfig.json
+D:\Zest_India-Training\DotNetCoreTasks\WebApiDay13Task\WebApiDay13Task\bin\Debug\net8.0\WebApiDay13Task.dll
+D:\Zest_India-Training\DotNetCoreTasks\WebApiDay13Task\WebApiDay13Task\bin\Debug\net8.0\WebApiDay13Task.pdb
+D:\Zest_India-Training\DotNetCoreTasks\WebApiDay13Task\WebApiDay13Task\bin\Debug\net8.0\Microsoft.OpenApi.dll
+D:\Zest_India-Training\DotNetCoreTasks\WebApiDay13Task\WebApiDay13Task\bin\Debug\net8.0\Swashbuckle.AspNetCore.Swagger.dll
+D:\Zest_India-Training\DotNetCoreTasks\WebApiDay13Task\WebApiDay13Task\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerGen.dll
+D:\Zest_India-Training\DotNetCoreTasks\WebApiDay13Task\WebApiDay13Task\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerUI.dll
+D:\Zest_India-Training\DotNetCoreTasks\WebApiDay13Task\WebApiDay13Task\obj\Debug\net8.0\WebApiDay13Task.csproj.AssemblyReference.cache
+D:\Zest_India-Training\DotNetCoreTasks\WebApiDay13Task\WebApiDay13Task\obj\Debug\net8.0\WebApiDay13Task.GeneratedMSBuildEditorConfig.editorconfig
+D:\Zest_India-Training\DotNetCoreTasks\WebApiDay13Task\WebApiDay13Task\obj\Debug\net8.0\WebApiDay13Task.AssemblyInfoInputs.cache
+D:\Zest_India-Training\DotNetCoreTasks\WebApiDay13Task\WebApiDay13Task\obj\Debug\net8.0\WebApiDay13Task.AssemblyInfo.cs
+D:\Zest_India-Training\DotNetCoreTasks\WebApiDay13Task\WebApiDay13Task\obj\Debug\net8.0\WebApiDay13Task.csproj.CoreCompileInputs.cache
+D:\Zest_India-Training\DotNetCoreTasks\WebApiDay13Task\WebApiDay13Task\obj\Debug\net8.0\WebApiDay13Task.MvcApplicationPartsAssemblyInfo.cs
+D:\Zest_India-Training\DotNetCoreTasks\WebApiDay13Task\WebApiDay13Task\obj\Debug\net8.0\WebApiDay13Task.MvcApplicationPartsAssemblyInfo.cache
+D:\Zest_India-Training\DotNetCoreTasks\WebApiDay13Task\WebApiDay13Task\obj\Debug\net8.0\staticwebassets.build.json
+D:\Zest_India-Training\DotNetCoreTasks\WebApiDay13Task\WebApiDay13Task\obj\Debug\net8.0\staticwebassets.development.json
+D:\Zest_India-Training\DotNetCoreTasks\WebApiDay13Task\WebApiDay13Task\obj\Debug\net8.0\staticwebassets\msbuild.WebApiDay13Task.Microsoft.AspNetCore.StaticWebAssets.props
+D:\Zest_India-Training\DotNetCoreTasks\WebApiDay13Task\WebApiDay13Task\obj\Debug\net8.0\staticwebassets\msbuild.build.WebApiDay13Task.props
+D:\Zest_India-Training\DotNetCoreTasks\WebApiDay13Task\WebApiDay13Task\obj\Debug\net8.0\staticwebassets\msbuild.buildMultiTargeting.WebApiDay13Task.props
+D:\Zest_India-Training\DotNetCoreTasks\WebApiDay13Task\WebApiDay13Task\obj\Debug\net8.0\staticwebassets\msbuild.buildTransitive.WebApiDay13Task.props
+D:\Zest_India-Training\DotNetCoreTasks\WebApiDay13Task\WebApiDay13Task\obj\Debug\net8.0\staticwebassets.pack.json
+D:\Zest_India-Training\DotNetCoreTasks\WebApiDay13Task\WebApiDay13Task\obj\Debug\net8.0\scopedcss\bundle\WebApiDay13Task.styles.css
+D:\Zest_India-Training\DotNetCoreTasks\WebApiDay13Task\WebApiDay13Task\obj\Debug\net8.0\WebApiDa.0349B839.Up2Date
+D:\Zest_India-Training\DotNetCoreTasks\WebApiDay13Task\WebApiDay13Task\obj\Debug\net8.0\WebApiDay13Task.dll
+D:\Zest_India-Training\DotNetCoreTasks\WebApiDay13Task\WebApiDay13Task\obj\Debug\net8.0\refint\WebApiDay13Task.dll
+D:\Zest_India-Training\DotNetCoreTasks\WebApiDay13Task\WebApiDay13Task\obj\Debug\net8.0\WebApiDay13Task.pdb
+D:\Zest_India-Training\DotNetCoreTasks\WebApiDay13Task\WebApiDay13Task\obj\Debug\net8.0\WebApiDay13Task.genruntimeconfig.cache
+D:\Zest_India-Training\DotNetCoreTasks\WebApiDay13Task\WebApiDay13Task\obj\Debug\net8.0\ref\WebApiDay13Task.dll
+D:\ZestIndia-Training\DotNetCoreTasks\Day13-WebAPI-LINQ\WebApiDay13Task\bin\Debug\net8.0\appsettings.Development.json
+D:\ZestIndia-Training\DotNetCoreTasks\Day13-WebAPI-LINQ\WebApiDay13Task\bin\Debug\net8.0\appsettings.json
+D:\ZestIndia-Training\DotNetCoreTasks\Day13-WebAPI-LINQ\WebApiDay13Task\bin\Debug\net8.0\WebApiDay13Task.exe
+D:\ZestIndia-Training\DotNetCoreTasks\Day13-WebAPI-LINQ\WebApiDay13Task\bin\Debug\net8.0\WebApiDay13Task.deps.json
+D:\ZestIndia-Training\DotNetCoreTasks\Day13-WebAPI-LINQ\WebApiDay13Task\bin\Debug\net8.0\WebApiDay13Task.runtimeconfig.json
+D:\ZestIndia-Training\DotNetCoreTasks\Day13-WebAPI-LINQ\WebApiDay13Task\bin\Debug\net8.0\WebApiDay13Task.dll
+D:\ZestIndia-Training\DotNetCoreTasks\Day13-WebAPI-LINQ\WebApiDay13Task\bin\Debug\net8.0\WebApiDay13Task.pdb
+D:\ZestIndia-Training\DotNetCoreTasks\Day13-WebAPI-LINQ\WebApiDay13Task\bin\Debug\net8.0\Microsoft.OpenApi.dll
+D:\ZestIndia-Training\DotNetCoreTasks\Day13-WebAPI-LINQ\WebApiDay13Task\bin\Debug\net8.0\Swashbuckle.AspNetCore.Swagger.dll
+D:\ZestIndia-Training\DotNetCoreTasks\Day13-WebAPI-LINQ\WebApiDay13Task\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerGen.dll
+D:\ZestIndia-Training\DotNetCoreTasks\Day13-WebAPI-LINQ\WebApiDay13Task\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerUI.dll
+D:\ZestIndia-Training\DotNetCoreTasks\Day13-WebAPI-LINQ\WebApiDay13Task\obj\Debug\net8.0\WebApiDay13Task.csproj.AssemblyReference.cache
+D:\ZestIndia-Training\DotNetCoreTasks\Day13-WebAPI-LINQ\WebApiDay13Task\obj\Debug\net8.0\WebApiDay13Task.GeneratedMSBuildEditorConfig.editorconfig
+D:\ZestIndia-Training\DotNetCoreTasks\Day13-WebAPI-LINQ\WebApiDay13Task\obj\Debug\net8.0\WebApiDay13Task.AssemblyInfoInputs.cache
+D:\ZestIndia-Training\DotNetCoreTasks\Day13-WebAPI-LINQ\WebApiDay13Task\obj\Debug\net8.0\WebApiDay13Task.AssemblyInfo.cs
+D:\ZestIndia-Training\DotNetCoreTasks\Day13-WebAPI-LINQ\WebApiDay13Task\obj\Debug\net8.0\WebApiDay13Task.csproj.CoreCompileInputs.cache
+D:\ZestIndia-Training\DotNetCoreTasks\Day13-WebAPI-LINQ\WebApiDay13Task\obj\Debug\net8.0\WebApiDay13Task.MvcApplicationPartsAssemblyInfo.cs
+D:\ZestIndia-Training\DotNetCoreTasks\Day13-WebAPI-LINQ\WebApiDay13Task\obj\Debug\net8.0\WebApiDay13Task.MvcApplicationPartsAssemblyInfo.cache
+D:\ZestIndia-Training\DotNetCoreTasks\Day13-WebAPI-LINQ\WebApiDay13Task\obj\Debug\net8.0\WebApiDay13Task.sourcelink.json
+D:\ZestIndia-Training\DotNetCoreTasks\Day13-WebAPI-LINQ\WebApiDay13Task\obj\Debug\net8.0\staticwebassets.build.json
+D:\ZestIndia-Training\DotNetCoreTasks\Day13-WebAPI-LINQ\WebApiDay13Task\obj\Debug\net8.0\staticwebassets.development.json
+D:\ZestIndia-Training\DotNetCoreTasks\Day13-WebAPI-LINQ\WebApiDay13Task\obj\Debug\net8.0\staticwebassets\msbuild.WebApiDay13Task.Microsoft.AspNetCore.StaticWebAssets.props
+D:\ZestIndia-Training\DotNetCoreTasks\Day13-WebAPI-LINQ\WebApiDay13Task\obj\Debug\net8.0\staticwebassets\msbuild.build.WebApiDay13Task.props
+D:\ZestIndia-Training\DotNetCoreTasks\Day13-WebAPI-LINQ\WebApiDay13Task\obj\Debug\net8.0\staticwebassets\msbuild.buildMultiTargeting.WebApiDay13Task.props
+D:\ZestIndia-Training\DotNetCoreTasks\Day13-WebAPI-LINQ\WebApiDay13Task\obj\Debug\net8.0\staticwebassets\msbuild.buildTransitive.WebApiDay13Task.props
+D:\ZestIndia-Training\DotNetCoreTasks\Day13-WebAPI-LINQ\WebApiDay13Task\obj\Debug\net8.0\staticwebassets.pack.json
+D:\ZestIndia-Training\DotNetCoreTasks\Day13-WebAPI-LINQ\WebApiDay13Task\obj\Debug\net8.0\scopedcss\bundle\WebApiDay13Task.styles.css
+D:\ZestIndia-Training\DotNetCoreTasks\Day13-WebAPI-LINQ\WebApiDay13Task\obj\Debug\net8.0\WebApiDa.0349B839.Up2Date
+D:\ZestIndia-Training\DotNetCoreTasks\Day13-WebAPI-LINQ\WebApiDay13Task\obj\Debug\net8.0\WebApiDay13Task.dll
+D:\ZestIndia-Training\DotNetCoreTasks\Day13-WebAPI-LINQ\WebApiDay13Task\obj\Debug\net8.0\refint\WebApiDay13Task.dll
+D:\ZestIndia-Training\DotNetCoreTasks\Day13-WebAPI-LINQ\WebApiDay13Task\obj\Debug\net8.0\WebApiDay13Task.pdb
+D:\ZestIndia-Training\DotNetCoreTasks\Day13-WebAPI-LINQ\WebApiDay13Task\obj\Debug\net8.0\WebApiDay13Task.genruntimeconfig.cache
+D:\ZestIndia-Training\DotNetCoreTasks\Day13-WebAPI-LINQ\WebApiDay13Task\obj\Debug\net8.0\ref\WebApiDay13Task.dll
